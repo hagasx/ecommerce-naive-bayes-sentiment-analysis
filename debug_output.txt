@@ -1,0 +1,45 @@
+DataFrame Head:
+                                                text
+0  Barang mendarat dengan aman, packing tebal dan...
+1  Saya beli dua, yang satu mati total tidak bisa...
+2  Pengiriman standar, 3 hari baru sampai. Tapi b...
+3  Suka banget sama warnanya, soft pastel gitu da...
+4  Penjual tidak ramah, ditanya baik-baik malah j...
+
+Columns: Index(['text'], dtype='object')
+
+Shape: (50, 1)
+
+Model loaded successfully.
+Classes: ['negatif' 'netral' 'positif']
+
+--- Processing ---
+
+Sample Processed Text:
+                                                text                                    processed_text
+0  Barang mendarat dengan aman, packing tebal dan...  barang darat aman packing tebal free bubble wrap
+1  Saya beli dua, yang satu mati total tidak bisa...  beli dua satu mati total nyala sama kecewa berat
+2  Pengiriman standar, 3 hari baru sampai. Tapi b...    kirim standar hari baru sampai tapi barang oke
+3  Suka banget sama warnanya, soft pastel gitu da...      suka sama warna soft pastel gitu bahan jatuh
+4  Penjual tidak ramah, ditanya baik-baik malah j...       jual ramah tanya baikbaik malah jawab ketus
+
+Prediction Distribution:
+prediction
+positif    21
+negatif    19
+netral     10
+Name: count, dtype: int64
+
+Sample Predictions:
+                                                text prediction
+0  Barang mendarat dengan aman, packing tebal dan...    positif
+1  Saya beli dua, yang satu mati total tidak bisa...    negatif
+2  Pengiriman standar, 3 hari baru sampai. Tapi b...     netral
+3  Suka banget sama warnanya, soft pastel gitu da...    positif
+4  Penjual tidak ramah, ditanya baik-baik malah j...    negatif
+5  Kualitas bahan biasa aja, tipis nerawang kalau...    negatif
+6  Best deal banget ini, harga murah kualitas pre...    positif
+7  Jangan ragu beli di sini, seller amanah dan fa...    positif
+8  Ekspedisinya lelet, barang nyasar entah kemana...    negatif
+9  Lumayan buat kado ulang tahun keponakan. Anak ...     netral
+Press any key to continue . . . 

@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit
+.streamlit/secrets.toml
+streamlit.log
+
+# Data and Models (exclude large files)
+data/*.csv
+data/*.pkl
+model/*.pkl
+*.pkl
+*.pickle
+*.h5
+*.joblib
+
+# Logs
+*.log
+logs/
+
+# Keep empty directories
+!data/.gitkeep
+!model/.gitkeep
